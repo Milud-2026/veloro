@@ -1,0 +1,8 @@
+{
+  "name": "ATELIER Essential Wear",
+  "description": "أتيلييه المغرب: تيشيرتات وقمصان بولو راقية للرجال والنساء، بخامات مختارة وتصاميم عصرية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
