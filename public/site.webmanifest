@@ -1,0 +1,19 @@
+{
+  "name": "ATELIER Essential Wear المغرب",
+  "short_name": "ATELIER",
+  "description": "تيشيرتات وقمصان بولو راقية في المغرب",
+  "lang": "ar-MA",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f7f3",
+  "theme_color": "#17211c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

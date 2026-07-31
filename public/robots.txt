@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://solevault-admin-store.hello906776.chatgpt.site/sitemap.xml
